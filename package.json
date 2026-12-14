@@ -14,39 +14,39 @@
 	"author": "Lina",
 	"license": "ISC",
 	"dependencies": {
-		"axios": "^1.18.1",
-		"body-parser": "^1.20.6",
-		"busboy": "^0.3.1",
+		"axios": "^1.22.0",
+		"busboy": "^1.6.0",
 		"cookie-parser": "^1.4.7",
 		"cors": "^2.8.5",
 		"dateformat": "^3.0.3",
 		"ejs": "^6.0.1",
 		"express": "^5.2.1",
-		"express-mailer": "^0.3.1",
-		"firebase": "^12.16.0",
-		"jade": "^1.11.0",
 		"md5": "^2.2.1",
-		"moment": "^2.29.1",
-		"morgan": "^1.11.0",
-		"multer": "^2.3.0",
-		"mysql": "2.18.0",
-		"node-pushnotifications": "^6.0.0",
-		"nodemailer": "^9.1.1",
-		"onesignal-node": "^3.2.1",
+		"moment": "^2.31.0",
+		"morgan": "^1.12.1",
+		"multer": "^2.5.0",
+		"mysql": "2.18.1",
+		"nodemailer": "^10.6.7",
+		"pug": "^3.0.4",
 		"random-number": "0.0.9",
-		"sequelize": "^6.37.8",
-		"socket.io": "^4.8.3",
-		"sqlstring": "^2.3.1",
+		"socket.io": "^4.8.4",
+		"sqlstring": "^2.3.3",
 		"threads": "^0.12.0"
 	},
 	"devDependencies": {
 		"nodemon": "^3.1.14"
 	},
 	"overrides": {
-		"onesignal-node": {
-			"request": {
-				"form-data": "2.5.6"
-			}
-		}
+		"proxy-addr": "2.0.8",
+		"body-parser": "2.4.0",
+		"qs": "6.17.2",
+		"ws": "8.23.2",
+		"engine.io": "6.6.13",
+		"picomatch": "2.3.2",
+		"follow-redirects": "1.16.3",
+		"ajv": "6.15.0",
+		"@fastify/busboy": "3.2.7",
+		"minimatch": "11.0.13",
+		"brace-expansion": "5.1.4"
 	}
 }
